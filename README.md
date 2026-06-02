@@ -2,7 +2,8 @@
 # NOTES-Repository is related to add meaningful information and issue triggering in production.
 
 /*********************** GIT Related Issues ********************************************/
-Query1 > when i commit the code it is not reflection current user commit. it is showing previous user commit id.
+
+Query1 > When i commit the code it is not reflection current user commit. it is showing previous user commit id.
 Response: This happens because Git is still configured with the old user's name and email on your local machine.
 When you run git commit, Git doesn't look at who is logged into GitHub or what SSH key you are using; it strictly looks at your local user.name and user.email settings to stamp the author identity onto the commit.
 
